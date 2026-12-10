@@ -1,4 +1,5 @@
 ### EX2 Generating Association Rules for Employee dataset using Apriori Algorithm
+### DATE: 12/10/2026
 ### AIM: To generate associate rules for the employee dataset using Apriori Algorithm.
 ### Description:
 In data mining, association rule learning is a popular and well researched method for discovering interesting
@@ -41,10 +42,7 @@ G40,high,yes,excellent,yes
 7) Explorer shows many options. In that click on ‘open file’ and select the arff file
 8) Click on edit button which shows buying table on weka.
 ### OUTPUT:
-
-<img width="462" height="517" alt="image" src="https://github.com/user-attachments/assets/11f755cf-c026-4bd9-a940-6084e6226be1" />
-
-
+<img width="1041" height="452" alt="image" src="https://github.com/user-attachments/assets/4d8656dd-ab2e-4979-97ed-c4363f37606d" />
 
 
 ### Procedure for Association Rules:
@@ -56,8 +54,8 @@ G40,high,yes,excellent,yes
 6) Click on Start button and output will be displayed on the right side of the window.
 
 ### OUTPUT:
-
-<img width="1916" height="1067" alt="image" src="https://github.com/user-attachments/assets/094f7cde-1ad4-4149-8f42-958f6e47d650" />
+<img width="1046" height="767" alt="image" src="https://github.com/user-attachments/assets/18b0ba57-100a-46e2-9cc3-afb0e7ee3433" />
+<img width="1045" height="301" alt="image" src="https://github.com/user-attachments/assets/7a1b4a0f-a9b8-46e8-92c5-22b6d88fdc88" />
 
 ### RESULT: 
-Associate rules for the transcation dataset using Apriori Algorithm has been generated successfully.
+Thus the generation of association rules for employee dataset using Apriori Algorithm was executed successfully.
